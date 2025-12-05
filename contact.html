@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CONTACT // NEXUS</title>
+  <meta content="Open a channel. Initialize your project. Connect with Nexus Systems." name="description">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="css/styles.css" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%2300ff9d'>◇</text></svg>">
+</head>
+<body>
+  <!-- Overlays -->
+  <div class="scanlines"></div>
+  <div class="crt-flicker"></div>
+  <div class="noise"></div>
+  <div class="grid-overlay"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <div class="page-wrapper">
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <span class="bracket">[</span>NEXUS<span class="bracket">]</span>
+          <span class="dot"></span>
+        </a>
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Systems</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="btn btn-glow active">Initialize</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="hero page-hero">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="container">
+        <div class="page-hero-content">
+          <div class="hero-meta">
+            <span class="meta-line"></span>
+            <div class="meta-status">
+              <span class="status-indicator"></span>
+              COMMS_ACTIVE
+            </div>
+          </div>
+          <h1 class="hero-title">
+            <span class="line"><span class="accent">ENQUIRIES</span></span>
+          </h1>
+          <p class="hero-description">
+            Ready to transform your operations? We'll analyze your requirements 
+            and architect a custom solution. <code>No commitment</code>, just conversation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section" style="background: var(--void-soft);">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-form-card" data-aos="fade-up">
+            <div class="terminal-bar" style="margin: -48px -48px 32px -48px; padding: 16px 20px; background: rgba(255,255,255,0.02); border-bottom: 1px solid var(--border);">
+              <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+              </div>
+              <span class="terminal-title">nexus@comms:~/new_transmission</span>
+            </div>
+            <h2>TRANSMIT MESSAGE</h2>
+            <p>Fields marked with <span style="color: var(--neon);">*</span> are required.</p>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="name">IDENTIFIER <span style="color: var(--neon);">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">ENDPOINT <span style="color: var(--neon);">*</span></label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="company">ORGANIZATION</label>
+                <input type="text" id="company" name="company" placeholder="Company name">
+              </div>
+              <div class="form-group">
+                <label for="service">SYSTEM_TYPE</label>
+                <select id="service" name="service">
+                  <option value="">-- Select System --</option>
+                  <option value="automation">Workflow Automation</option>
+                  <option value="agents">Cognitive Agents</option>
+                  <option value="document">Document Intelligence</option>
+                  <option value="predictive">Predictive Systems</option>
+                  <option value="integration">System Integration</option>
+                  <option value="custom">Custom Development</option>
+                  <option value="consult">Strategy Consultation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget">BUDGET_RANGE</label>
+                <div class="budget-slider-container">
+                  <input type="range" id="budget-slider" name="budget" min="100" max="10000" value="2500" step="100" class="budget-slider">
+                  <div class="budget-display">
+                    <span class="budget-value" id="budget-value">$2,500</span>
+                  </div>
+                  <div class="budget-labels">
+                    <span>$100</span>
+                    <span>$10K+</span>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">MESSAGE_BODY <span style="color: var(--neon);">*</span></label>
+                <textarea id="message" name="message" placeholder="Describe your challenge, current systems, and desired outcomes..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-glow btn-full">
+                <span>_transmit</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+          <div class="contact-info-wrapper" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-card">
+              <h3 data-title="DIRECT CHANNELS">DIRECT CHANNELS</h3>
+              <p>For immediate connection:</p>
+              <div style="margin-top: 24px;">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 20px;">
+                  <div style="width: 40px; height: 40px; background: var(--void); border: 1px solid var(--neon); display: flex; align-items: center; justify-content: center; color: var(--neon);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+                  <div>
+                    <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-dim); margin-bottom: 4px;">EMAIL</div>
+                    <a href="mailto:hello@nexusai.systems" style="color: var(--white); font-size: 13px;">hello@nexusai.systems</a>
+                  </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 20px;">
+                  <div style="width: 40px; height: 40px; background: var(--void); border: 1px solid var(--neon); display: flex; align-items: center; justify-content: center; color: var(--neon);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 7h7l-5.5 5 2 7.5L12 17l-6.5 4.5 2-7.5L2 9h7l3-7z"/></svg></div>
+                  <div>
+                    <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-dim); margin-bottom: 4px;">PRIORITY</div>
+                    <a href="mailto:priority@nexusai.systems" style="color: var(--white); font-size: 13px;">priority@nexusai.systems</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <h3 data-title="RESPONSE PROTOCOL">RESPONSE PROTOCOL</h3>
+              <p>What happens after transmission:</p>
+              <div style="margin-top: 24px;">
+                <div style="display: flex; gap: 16px; margin-bottom: 20px;">
+                  <div style="color: var(--neon); font-weight: 600;">01</div>
+                  <div>
+                    <div style="color: var(--white); font-weight: 600; margin-bottom: 4px;">Acknowledgment</div>
+                    <div style="color: var(--text-dim); font-size: 12px;">Within 2 hours</div>
+                  </div>
+                </div>
+                <div style="display: flex; gap: 16px; margin-bottom: 20px;">
+                  <div style="color: var(--neon); font-weight: 600;">02</div>
+                  <div>
+                    <div style="color: var(--white); font-weight: 600; margin-bottom: 4px;">Initial Analysis</div>
+                    <div style="color: var(--text-dim); font-size: 12px;">Within 24 hours</div>
+                  </div>
+                </div>
+                <div style="display: flex; gap: 16px;">
+                  <div style="color: var(--neon); font-weight: 600;">03</div>
+                  <div>
+                    <div style="color: var(--white); font-weight: 600; margin-bottom: 4px;">Discovery Call</div>
+                    <div style="color: var(--text-dim); font-size: 12px;">Within 48 hours</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <h3 data-title="SYSTEM STATUS">SYSTEM STATUS</h3>
+              <p>Current operational state:</p>
+              <div style="margin-top: 24px;">
+                <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                  <span style="color: var(--text);">API Gateway</span>
+                  <span style="display: flex; align-items: center; gap: 8px; color: var(--neon); font-size: 11px;">
+                    <span style="width: 6px; height: 6px; background: var(--neon); box-shadow: 0 0 10px var(--neon-glow);"></span>
+                    OPERATIONAL
+                  </span>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                  <span style="color: var(--text);">Comms Server</span>
+                  <span style="display: flex; align-items: center; gap: 8px; color: var(--neon); font-size: 11px;">
+                    <span style="width: 6px; height: 6px; background: var(--neon); box-shadow: 0 0 10px var(--neon-glow);"></span>
+                    OPERATIONAL
+                  </span>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0;">
+                  <span style="color: var(--text);">Processing Queue</span>
+                  <span style="display: flex; align-items: center; gap: 8px; color: var(--neon); font-size: 11px;">
+                    <span style="width: 6px; height: 6px; background: var(--neon); box-shadow: 0 0 10px var(--neon-glow);"></span>
+                    OPERATIONAL
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo">
+              <span class="bracket">[</span>NEXUS<span class="bracket">]</span>
+            </a>
+            <p class="footer-desc">We architect intelligent systems for businesses operating at the edge of possibility.</p>
+          </div>
+          <div>
+            <h4 class="footer-title">SYSTEMS</h4>
+            <ul class="footer-links">
+              <li><a href="services.html">Workflow Automation</a></li>
+              <li><a href="services.html">Cognitive Agents</a></li>
+              <li><a href="services.html">Document Intelligence</a></li>
+              <li><a href="services.html">Predictive Systems</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">NEXUS</h4>
+            <ul class="footer-links">
+              <li><a href="about.html">About</a></li>
+              <li><a href="#">Case Studies</a></li>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">CONNECT</h4>
+            <ul class="footer-links">
+              <li><a href="mailto:hello@nexusai.systems">hello@nexusai.systems</a></li>
+              <li><a href="contact.html">Initialize Project</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 NEXUS SYSTEMS. ALL RIGHTS RESERVED.</p>
+          <div class="footer-status">
+            <span class="dot"></span>
+            ALL SYSTEMS OPERATIONAL
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

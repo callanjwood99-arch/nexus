@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SYSTEMS // NEXUS</title>
+  <meta content="Advanced AI systems. Workflow automation, cognitive agents, predictive analytics, and custom software architecture." name="description">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="css/styles.css" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%2300ff9d'>◇</text></svg>">
+</head>
+<body>
+  <!-- Overlays -->
+  <div class="scanlines"></div>
+  <div class="crt-flicker"></div>
+  <div class="noise"></div>
+  <div class="grid-overlay"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <div class="page-wrapper">
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <span class="bracket">[</span>NEXUS<span class="bracket">]</span>
+          <span class="dot"></span>
+        </a>
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link active">Systems</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="btn btn-glow">Initialize</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="hero page-hero">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="container">
+        <div class="page-hero-content">
+          <div class="hero-meta">
+            <span class="meta-line"></span>
+            <div class="meta-status">
+              <span class="status-indicator"></span>
+              SYSTEMS_CATALOG
+            </div>
+          </div>
+          <h1 class="hero-title">
+            <span class="line">INTELLIGENCE</span>
+            <span class="line"><span class="accent">SYSTEMS</span></span>
+          </h1>
+          <p class="hero-description">
+            We architect custom AI infrastructure for complex operational challenges. 
+            Each system is purpose-built, rigorously tested, and designed for <code>production scale</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED SERVICES -->
+    <section class="section">
+      <div class="container">
+        <div class="services-grid">
+          <div class="service-card" data-aos="fade-up">
+            <span class="service-index">01</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <h3 class="service-title" data-title="WORKFLOW AUTOMATION">WORKFLOW AUTOMATION</h3>
+              <p class="service-desc">
+                Eliminate repetitive manual processes with intelligent automation systems. 
+                We analyze your operations, identify friction points, and deploy custom automation 
+                that integrates seamlessly with your existing stack.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">TRIGGERS</span>
+                <span class="process-tag">ROUTING</span>
+                <span class="process-tag">PIPELINES</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card" data-aos="fade-up" data-aos-delay="50">
+            <span class="service-index">02</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>
+              <h3 class="service-title" data-title="COGNITIVE AGENTS">COGNITIVE AGENTS</h3>
+              <p class="service-desc">
+                Deploy autonomous AI agents for complex, multi-step task handling. 
+                Customer support bots with true understanding. Data analysts that never sleep. 
+                Decision engines that scale infinitely.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">NLU</span>
+                <span class="process-tag">AUTONOMY</span>
+                <span class="process-tag">LEARNING</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="service-index">03</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+              <h3 class="service-title" data-title="DOCUMENT INTELLIGENCE">DOCUMENT INTELLIGENCE</h3>
+              <p class="service-desc">
+                Transform unstructured data into actionable intelligence. 
+                Enterprise-grade OCR, intelligent classification, entity extraction, 
+                and semantic search across your entire document corpus.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">OCR</span>
+                <span class="process-tag">EXTRACTION</span>
+                <span class="process-tag">SEARCH</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+            <span class="service-index">04</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+              <h3 class="service-title" data-title="PREDICTIVE SYSTEMS">PREDICTIVE SYSTEMS</h3>
+              <p class="service-desc">
+                See the future before it happens. Advanced forecasting models 
+                for demand prediction, churn prevention, anomaly detection, 
+                and risk assessment with neural precision.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">FORECAST</span>
+                <span class="process-tag">DETECTION</span>
+                <span class="process-tag">RISK</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <span class="service-index">05</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg></div>
+              <h3 class="service-title" data-title="SYSTEM INTEGRATION">SYSTEM INTEGRATION</h3>
+              <p class="service-desc">
+                Unified data pipelines across your entire technology stack. 
+                Custom APIs, webhooks, real-time synchronization, 
+                and data transformation without friction.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">APIs</span>
+                <span class="process-tag">WEBHOOKS</span>
+                <span class="process-tag">ETL</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card" data-aos="fade-up" data-aos-delay="250">
+            <span class="service-index">06</span>
+            <div class="service-content">
+              <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a8 8 0 018 8c0 2.5-1.5 5-4 6.5V18a2 2 0 01-2 2h-4a2 2 0 01-2-2v-1.5C5.5 15 4 12.5 4 10a8 8 0 018-8z"/><path d="M10 22h4M12 18v4"/></svg></div>
+              <h3 class="service-title" data-title="CUSTOM AI DEVELOPMENT">CUSTOM AI DEVELOPMENT</h3>
+              <p class="service-desc">
+                Bespoke AI solutions for unique challenges. 
+                From fine-tuned language models to computer vision systems, 
+                we build intelligence that doesn't exist anywhere else.
+              </p>
+              <div class="process-tags" style="margin-top: 24px;">
+                <span class="process-tag">LLM</span>
+                <span class="process-tag">VISION</span>
+                <span class="process-tag">CUSTOM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="section" style="background: var(--void-soft);">
+      <div class="container">
+        <div class="section-header center">
+          <div class="section-tag">INFRASTRUCTURE</div>
+          <h2 class="section-title">TECHNICAL SUBSTRATE</h2>
+          <p class="section-desc">Built on battle-tested infrastructure. Deployed across global edge networks.</p>
+        </div>
+        <div class="terminal" style="max-width: 800px; margin: 0 auto;" data-aos="fade-up">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+            </div>
+            <span class="terminal-title">nexus@core:~/stack</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line visible">
+              <span class="terminal-prompt">▶</span>
+              <span class="terminal-cmd">cat tech_stack.json</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output">{</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "compute": ["AWS", "GCP", "Azure", "Edge"],</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "ai_frameworks": ["PyTorch", "TensorFlow", "JAX"],</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "llm_stack": ["GPT-4", "Claude", "Llama", "Custom"],</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "databases": ["PostgreSQL", "Redis", "Pinecone"],</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "orchestration": ["Kubernetes", "Docker", "Terraform"],</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output info">  "monitoring": ["Prometheus", "Grafana", "Custom"]</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-output">}</span>
+            </div>
+            <div class="terminal-line visible">
+              <span class="terminal-prompt">▶</span>
+              <span class="terminal-cmd"><span class="terminal-cursor"></span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card" data-aos="zoom-in">
+          <div class="cta-content">
+            <h2 class="cta-title" data-title="READY TO BUILD?">READY TO <span class="accent">BUILD</span>?</h2>
+            <p class="cta-desc">We'll architect the perfect system for your operational requirements.</p>
+            <div class="cta-actions">
+              <a href="contact.html" class="btn btn-glow">
+                <span>_enquire</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo">
+              <span class="bracket">[</span>NEXUS<span class="bracket">]</span>
+            </a>
+            <p class="footer-desc">We architect intelligent systems for businesses operating at the edge of possibility.</p>
+          </div>
+          <div>
+            <h4 class="footer-title">SYSTEMS</h4>
+            <ul class="footer-links">
+              <li><a href="services.html">Workflow Automation</a></li>
+              <li><a href="services.html">Cognitive Agents</a></li>
+              <li><a href="services.html">Document Intelligence</a></li>
+              <li><a href="services.html">Predictive Systems</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">NEXUS</h4>
+            <ul class="footer-links">
+              <li><a href="about.html">About</a></li>
+              <li><a href="#">Case Studies</a></li>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">CONNECT</h4>
+            <ul class="footer-links">
+              <li><a href="mailto:hello@nexusai.systems">hello@nexusai.systems</a></li>
+              <li><a href="contact.html">Initialize Project</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 NEXUS SYSTEMS. ALL RIGHTS RESERVED.</p>
+          <div class="footer-status">
+            <span class="dot"></span>
+            ALL SYSTEMS OPERATIONAL
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
